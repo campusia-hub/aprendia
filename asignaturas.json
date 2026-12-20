@@ -3147,7 +3147,7 @@
    "universidad": "UPEC",
    "titulacion": "Carrera de Agropecuaria",
    "asignatura": "Fitopatología",
-   "codigo": null,
+   "codigo": "0811-BF4UP-AJ2025",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -3167,10 +3167,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "homeostasia",
