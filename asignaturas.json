@@ -130,8 +130,8 @@
    "doi": "10.5281/zenodo.23843518",
    "universidad": "UMH",
    "titulacion": "Máster Universitario en Ingeniería Agronómica",
-   "asignatura": null,
-   "codigo": null,
+   "asignatura": "Gestión de la Calidad y la Seguridad Agroalimentaria",
+   "codigo": "3490",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -151,11 +151,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "asignatura",
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "mejoria",
@@ -202,7 +198,7 @@
    "universidad": "UMH",
    "titulacion": "Máster Universitario en Viticultura y Enología",
    "asignatura": "Vinos del Mundo",
-   "codigo": null,
+   "codigo": "3194",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -233,7 +229,6 @@
    ],
    "galeria": "curada",
    "revisar": [
-    "codigo",
     "doi"
    ]
   },
@@ -245,8 +240,8 @@
    "doi": "10.5281/zenodo.23823263",
    "universidad": "UMH",
    "titulacion": "Máster en Gestión y Diseño de Proyectos e Instalaciones",
-   "asignatura": null,
-   "codigo": null,
+   "asignatura": "Proyectos de Industrias Agroalimentarias",
+   "codigo": "2778",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -271,11 +266,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "asignatura",
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "enlacia",
@@ -410,7 +401,7 @@
    "universidad": "UMH",
    "titulacion": "Grado en Biotecnología",
    "asignatura": "Virología",
-   "codigo": null,
+   "codigo": "1394",
    "rama": "Ciencias",
    "ambito": "asignatura",
    "autores": [
@@ -435,10 +426,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "externalia",
@@ -790,7 +778,7 @@
    "universidad": "UMH",
    "titulacion": "Grado en Administración y Dirección de Empresas",
    "asignatura": "Economía Internacional",
-   "codigo": null,
+   "codigo": "2169",
    "rama": "Ciencias Sociales y Jurídicas",
    "ambito": "asignatura",
    "autores": [
@@ -817,10 +805,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "internacionalia",
@@ -1105,7 +1090,7 @@
    "universidad": "UMH",
    "titulacion": "Grado en Periodismo",
    "asignatura": "Estadística",
-   "codigo": null,
+   "codigo": "1200",
    "rama": "Ciencias Sociales y Jurídicas",
    "ambito": "asignatura",
    "autores": [
@@ -1142,10 +1127,7 @@
     }
    ],
    "idiomas": null,
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "consultoria",
@@ -1174,8 +1156,7 @@
    "idiomas": null,
    "galeria": "curada",
    "revisar": [
-    "asignatura",
-    "codigo"
+    "asignatura"
    ]
   },
   {
@@ -1268,7 +1249,7 @@
    "universidad": "UMH",
    "titulacion": "Grado en Ciencias de la Actividad Física y del Deporte",
    "asignatura": "Control Motor",
-   "codigo": null,
+   "codigo": "949",
    "rama": "Ciencias de la Salud",
    "ambito": "asignatura",
    "autores": [
@@ -1288,10 +1269,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "paradeportia",
@@ -1441,7 +1419,7 @@
    "universidad": "UMH",
    "titulacion": "Grado en Farmacia",
    "asignatura": "Fisicoquímica",
-   "codigo": null,
+   "codigo": "1707",
    "rama": "Ciencias de la Salud",
    "ambito": "asignatura",
    "autores": [
@@ -1461,10 +1439,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "farmacoforia",
@@ -1475,7 +1450,7 @@
    "universidad": "UMH",
    "titulacion": "Grado en Farmacia",
    "asignatura": "Química Farmacéutica I",
-   "codigo": null,
+   "codigo": "1692",
    "rama": "Ciencias de la Salud",
    "ambito": "asignatura",
    "autores": [
@@ -1495,10 +1470,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "galenia",
@@ -1576,7 +1548,7 @@
    "universidad": "UMH",
    "titulacion": "Grado en Farmacia",
    "asignatura": "Técnicas de Laboratorio",
-   "codigo": null,
+   "codigo": "1160",
    "rama": "Ciencias de la Salud",
    "ambito": "asignatura",
    "autores": [
@@ -1596,10 +1568,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "biopyia",
@@ -1609,8 +1578,8 @@
    "doi": "10.5281/zenodo.23198314",
    "universidad": "UMH",
    "titulacion": "Grado en Medicina",
-   "asignatura": "Bioestadística (Python)",
-   "codigo": null,
+   "asignatura": "Bioestadística",
+   "codigo": "1964",
    "rama": "Ciencias de la Salud",
    "ambito": "asignatura",
    "autores": [
@@ -1625,10 +1594,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "familia",
@@ -1759,8 +1725,8 @@
    "doi": "10.5281/zenodo.23352037",
    "universidad": "UMH",
    "titulacion": "Grado en Medicina",
-   "asignatura": "Historia de la Medicina",
-   "codigo": null,
+   "asignatura": "Historia de la Medicina, Documentación y Antropología Médica",
+   "codigo": "1019",
    "rama": "Ciencias de la Salud",
    "ambito": "asignatura",
    "autores": [
@@ -1780,10 +1746,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "metabolia",
@@ -1876,7 +1839,7 @@
    "universidad": "UMH",
    "titulacion": "Grado en Medicina",
    "asignatura": "Patología Médico-Quirúrgica del Sistema Nefrourinario",
-   "codigo": null,
+   "codigo": "1956",
    "rama": "Ciencias de la Salud",
    "ambito": "asignatura",
    "autores": [
@@ -1896,10 +1859,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "preventia",
@@ -1948,8 +1908,8 @@
    "doi": "10.5281/zenodo.23591665",
    "universidad": "UMH",
    "titulacion": "Grado en Medicina",
-   "asignatura": "Psicología Médica",
-   "codigo": null,
+   "asignatura": "Psicología",
+   "codigo": "1018",
    "rama": "Ciencias de la Salud",
    "ambito": "asignatura",
    "autores": [
@@ -1979,10 +1939,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "pymedia",
@@ -1992,8 +1949,8 @@
    "doi": "10.5281/zenodo.23187316",
    "universidad": "UMH",
    "titulacion": "Grado en Medicina",
-   "asignatura": "Bioestadística (Python)",
-   "codigo": null,
+   "asignatura": "Bioestadística",
+   "codigo": "1964",
    "rama": "Ciencias de la Salud",
    "ambito": "asignatura",
    "autores": [
@@ -2008,10 +1965,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "sindromia",
@@ -2537,10 +2491,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "consentia",
@@ -2571,10 +2522,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "cumplia",
@@ -2605,10 +2553,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "dermatoscopia",
@@ -2639,10 +2584,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "esteticia",
@@ -2675,8 +2617,7 @@
    ],
    "galeria": "curada",
    "revisar": [
-    "asignatura",
-    "codigo"
+    "asignatura"
    ]
   },
   {
@@ -2708,10 +2649,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "pautia",
@@ -2742,10 +2680,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "seguimia",
@@ -2776,10 +2711,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "urgencia",
@@ -2810,10 +2742,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "valoria",
@@ -2844,10 +2773,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "optimia",
@@ -2975,38 +2901,6 @@
    "galeria": "curada",
    "revisar": [
     "codigo"
-   ]
-  },
-  {
-   "id": "bioestadistica",
-   "nombre": "Bioestadística",
-   "url": "https://campusia-unphu.github.io/bioestadistica/",
-   "repo": "https://github.com/campusia-unphu/bioestadistica",
-   "doi": null,
-   "universidad": "UNPHU",
-   "titulacion": null,
-   "asignatura": "Bioestadística con Python",
-   "codigo": null,
-   "rama": "Ciencias de la Salud",
-   "ambito": "asignatura",
-   "autores": [
-    {
-     "nombre": "Fernando Borrás Rocher",
-     "orcid": "0000-0002-5519-4573",
-     "afiliacion": "Universidad Miguel Hernández de Elche"
-    }
-   ],
-   "idiomas": [
-    "es",
-    "en",
-    "pt"
-   ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo",
-    "titulacion",
-    "doi",
-    "autores"
    ]
   },
   {
