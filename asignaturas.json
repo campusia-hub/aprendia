@@ -23,7 +23,7 @@
    "doi": "10.5281/zenodo.23884076",
    "universidad": "UMH",
    "titulacion": "Grado en Ciencia y Tecnología de los Alimentos",
-   "asignatura": null,
+   "asignatura": "Propiedades Físico-Químicas de Alimentos",
    "codigo": "1536",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
@@ -49,10 +49,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "asignatura"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "funcionalia",
