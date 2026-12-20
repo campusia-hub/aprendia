@@ -263,7 +263,7 @@
    "repo": "https://github.com/fborrasumh/enlacia",
    "doi": "10.5281/zenodo.25466104",
    "universidad": "UMH",
-   "titulacion": null,
+   "titulacion": "Grado en Estadística Empresarial",
    "asignatura": "Modelos Lineales Generalizados",
    "codigo": "8370",
    "rama": "Ciencias",
@@ -285,10 +285,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "titulacion"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "ingenia",
@@ -2729,7 +2726,7 @@
    "repo": "https://github.com/fborrasumh/optimia",
    "doi": "10.5281/zenodo.23352987",
    "universidad": "UMH",
-   "titulacion": null,
+   "titulacion": "Máster Universitario en Estadística Computacional y Ciencia de Datos para la Toma de Decisiones",
    "asignatura": "Investigación Operativa",
    "codigo": "2790",
    "rama": "Ingeniería y Arquitectura",
@@ -2751,10 +2748,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "titulacion"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "isomorfia",
