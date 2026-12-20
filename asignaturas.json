@@ -797,8 +797,8 @@
    "doi": "10.5281/zenodo.23158465",
    "universidad": "UMH",
    "titulacion": "Grado en Administración y Dirección de Empresas",
-   "asignatura": "Organización de Empresas",
-   "codigo": null,
+   "asignatura": "Dirección Internacional de la Empresa",
+   "codigo": "2189",
    "rama": "Ciencias Sociales y Jurídicas",
    "ambito": "asignatura",
    "autores": [
@@ -814,10 +814,7 @@
     }
    ],
    "idiomas": null,
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "audiencia",
