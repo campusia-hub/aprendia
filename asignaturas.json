@@ -194,7 +194,7 @@
    "nombre": "VinIA",
    "url": "https://fborrasumh.github.io/vinia/",
    "repo": "https://github.com/fborrasumh/vinia",
-   "doi": null,
+   "doi": "10.5281/zenodo.25466102",
    "universidad": "UMH",
    "titulacion": "Máster Universitario en Viticultura y Enología",
    "asignatura": "Vinos del Mundo",
@@ -227,10 +227,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "doi"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "agroindustria",
@@ -273,7 +270,7 @@
    "nombre": "EnlacIA",
    "url": "https://fborrasumh.github.io/enlacia/",
    "repo": "https://github.com/fborrasumh/enlacia",
-   "doi": null,
+   "doi": "10.5281/zenodo.25466104",
    "universidad": "UMH",
    "titulacion": null,
    "asignatura": "Modelos Lineales Generalizados",
@@ -285,6 +282,10 @@
      "nombre": "Fernando Borrás Rocher",
      "orcid": "0000-0002-5519-4573",
      "afiliacion": "Universidad Miguel Hernández de Elche"
+    },
+    {
+     "nombre": "María Asunción Martínez Mayoral",
+     "afiliacion": "Universidad Miguel Hernández de Elche"
     }
    ],
    "idiomas": [
@@ -294,9 +295,7 @@
    ],
    "galeria": "curada",
    "revisar": [
-    "titulacion",
-    "doi",
-    "autores"
+    "titulacion"
    ]
   },
   {
@@ -554,7 +553,7 @@
    "nombre": "umh3615",
    "url": "https://campusia-biotecnologia-bioingenieria.github.io/umh3615/",
    "repo": "https://github.com/campusia-biotecnologia-bioingenieria/umh3615",
-   "doi": null,
+   "doi": "10.5281/zenodo.25466108",
    "universidad": "UMH",
    "titulacion": "Máster Universitario en Biotecnología y Bioingeniería",
    "asignatura": "Actividad investigadora y su financiación",
@@ -661,10 +660,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "doi"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "optimizia",
@@ -1972,7 +1968,7 @@
    "nombre": "SindromIA",
    "url": "https://fborrasumh.github.io/sindromia/",
    "repo": "https://github.com/fborrasumh/sindromia",
-   "doi": null,
+   "doi": "10.5281/zenodo.25466098",
    "universidad": "UMH",
    "titulacion": "Grado en Medicina",
    "asignatura": "Patología General",
@@ -1996,10 +1992,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "doi"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "psicohistoria",
@@ -2334,7 +2327,7 @@
    "nombre": "umh617",
    "url": "https://campusia-masterclinicaquirurgica.github.io/umh617/",
    "repo": "https://github.com/campusia-masterclinicaquirurgica/umh617",
-   "doi": null,
+   "doi": "10.5281/zenodo.25466114",
    "universidad": "UMH",
    "titulacion": "Máster Universitario en Investigación Clínica y Quirúrgica",
    "asignatura": "Metodología de investigación I",
@@ -2398,17 +2391,14 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "doi"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "umh3645",
    "nombre": "umh3645",
    "url": "https://campusia-mastermedurgencias.github.io/umh3645/",
    "repo": "https://github.com/campusia-mastermedurgencias/umh3645",
-   "doi": null,
+   "doi": "10.5281/zenodo.25466118",
    "universidad": "UMH",
    "titulacion": "Máster Universitario en Medicina de Urgencias-Emergencias",
    "asignatura": "Ámbitos, bases bioéticas y seguridad del paciente",
@@ -2457,10 +2447,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "doi"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "anamnesia",
