@@ -728,7 +728,7 @@
    "asignatura": "Marketing Internacional",
    "codigo": null,
    "rama": "Ciencias Sociales y Jurídicas",
-   "ambito": "asignatura",
+   "ambito": "titulacion",
    "autores": [
     {
      "nombre": "Fernando Borrás Rocher",
@@ -746,10 +746,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "internacional",
