@@ -62,8 +62,8 @@
    "doi": "10.5281/zenodo.23822320",
    "universidad": "UMH",
    "titulacion": "Grado en Ciencia y Tecnología de los Alimentos",
-   "asignatura": "Alimentos funcionales",
-   "codigo": null,
+   "asignatura": "Alimentos Funcionales",
+   "codigo": "1548",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -83,10 +83,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "frutalia",
@@ -95,9 +92,9 @@
    "repo": "https://github.com/fborrasumh/frutalia",
    "doi": "10.5281/zenodo.23161695",
    "universidad": "UMH",
-   "titulacion": "Ingeniería Agronómica",
+   "titulacion": "Grado en Ingeniería Agroalimentaria y Agroambiental",
    "asignatura": "Fruticultura",
-   "codigo": null,
+   "codigo": "2306",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -117,10 +114,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "calidadia",
@@ -285,7 +279,8 @@
     },
     {
      "nombre": "María Asunción Martínez Mayoral",
-     "afiliacion": "Universidad Miguel Hernández de Elche"
+     "afiliacion": "Universidad Miguel Hernández de Elche",
+     "orcid": "0000-0001-6944-7335"
     }
    ],
    "idiomas": [
@@ -467,7 +462,7 @@
    "universidad": "UMH",
    "titulacion": "Grado en Ciencias Ambientales",
    "asignatura": "Botánica",
-   "codigo": null,
+   "codigo": "1088",
    "rama": "Ciencias",
    "ambito": "asignatura",
    "autores": [
@@ -483,10 +478,7 @@
     }
    ],
    "idiomas": null,
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "phytodiagnostix",
@@ -526,8 +518,8 @@
    "doi": "10.5281/zenodo.23138255",
    "universidad": "UMH",
    "titulacion": "Grado en Ciencias Ambientales",
-   "asignatura": "Fisiología vegetal (simulador)",
-   "codigo": null,
+   "asignatura": "Fisiología Vegetal",
+   "codigo": "1143",
    "rama": "Ciencias",
    "ambito": "asignatura",
    "autores": [
@@ -707,7 +699,7 @@
    "universidad": "UMH",
    "titulacion": "Grado en Administración y Dirección de Empresas",
    "asignatura": "Contabilidad de Sociedades",
-   "codigo": null,
+   "codigo": "2172",
    "rama": "Ciencias Sociales y Jurídicas",
    "ambito": "asignatura",
    "autores": [
@@ -726,10 +718,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "culturia",
@@ -1113,7 +1102,8 @@
      "nombre": "Inés Hernández"
     },
     {
-     "nombre": "M.ª Asunción Martínez Mayoral"
+     "nombre": "M.ª Asunción Martínez Mayoral",
+     "orcid": "0000-0001-6944-7335"
     },
     {
      "nombre": "Josep Moltó"
@@ -1316,8 +1306,8 @@
    "doi": "10.5281/zenodo.23091369",
    "universidad": "UMH",
    "titulacion": "Grado en Ciencias de la Actividad Física y del Deporte",
-   "asignatura": "Planificación del entrenamiento",
-   "codigo": null,
+   "asignatura": "Planificación del Entrenamiento Deportivo",
+   "codigo": "1617",
    "rama": "Ciencias de la Salud",
    "ambito": "asignatura",
    "autores": [
@@ -1337,10 +1327,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "planificaia-docente",
@@ -1350,8 +1337,8 @@
    "doi": "10.5281/zenodo.23091372",
    "universidad": "UMH",
    "titulacion": "Grado en Ciencias de la Actividad Física y del Deporte",
-   "asignatura": "Planificación del entrenamiento (evaluación docente)",
-   "codigo": null,
+   "asignatura": "Planificación del Entrenamiento Deportivo",
+   "codigo": "1617",
    "rama": "Ciencias de la Salud",
    "ambito": "asignatura",
    "autores": [
@@ -1367,10 +1354,7 @@
     }
    ],
    "idiomas": null,
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "cromatia",
@@ -1380,8 +1364,8 @@
    "doi": "10.5281/zenodo.23385805",
    "universidad": "UMH",
    "titulacion": "Grado en Farmacia",
-   "asignatura": "Cromatografía líquida (HPLC)",
-   "codigo": null,
+   "asignatura": "Técnicas Instrumentales",
+   "codigo": "1708",
    "rama": "Ciencias de la Salud",
    "ambito": "asignatura",
    "autores": [
@@ -2805,7 +2789,7 @@
    "universidad": "UMH",
    "titulacion": "Grado en Ingeniería Eléctrica",
    "asignatura": "Automatización Industrial",
-   "codigo": null,
+   "codigo": "2210",
    "rama": "Ingeniería y Arquitectura",
    "ambito": "asignatura",
    "autores": [
@@ -2821,10 +2805,7 @@
     }
    ],
    "idiomas": null,
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "circuitia",
@@ -2833,9 +2814,9 @@
    "repo": "https://github.com/fborrasumh/circuitia",
    "doi": "10.5281/zenodo.23137449",
    "universidad": "UMH",
-   "titulacion": "Grados de Ingeniería",
-   "asignatura": "Análisis de circuitos",
-   "codigo": null,
+   "titulacion": "Grado en Ingeniería Eléctrica",
+   "asignatura": "Teoría de Circuitos",
+   "codigo": "2206",
    "rama": "Ingeniería y Arquitectura",
    "ambito": "asignatura",
    "autores": [
@@ -2863,9 +2844,9 @@
    "repo": "https://github.com/fborrasumh/normativia",
    "doi": "10.5281/zenodo.23430567",
    "universidad": "UMH",
-   "titulacion": "Grados y másteres de Ingeniería Eléctrica e Industrial",
-   "asignatura": "Instalaciones eléctricas de baja tensión",
-   "codigo": null,
+   "titulacion": "Grado en Ingeniería Eléctrica",
+   "asignatura": "Instalaciones Eléctricas de B.T.",
+   "codigo": "2225",
    "rama": "Ingeniería y Arquitectura",
    "ambito": "asignatura",
    "autores": [
