@@ -491,7 +491,7 @@
    "asignatura": "Diagnóstico vegetal",
    "codigo": null,
    "rama": "Ciencias",
-   "ambito": "asignatura",
+   "ambito": "titulacion",
    "autores": [
     {
      "nombre": "Fernando Borrás Rocher",
@@ -505,10 +505,7 @@
     }
    ],
    "idiomas": null,
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "simuplanta",
@@ -1140,10 +1137,7 @@
     }
    ],
    "idiomas": null,
-   "galeria": "curada",
-   "revisar": [
-    "asignatura"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "ciberdelincuencia",
@@ -2586,10 +2580,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "asignatura"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "labia",
