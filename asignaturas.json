@@ -2930,7 +2930,7 @@
    "universidad": "UPEC",
    "titulacion": "Carrera de Agropecuaria",
    "asignatura": "Agricultura de Precisión",
-   "codigo": null,
+   "codigo": "0811BAP9UP-AJ2025",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -2950,10 +2950,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "atmosferia",
@@ -2964,7 +2961,7 @@
    "universidad": "UPEC",
    "titulacion": "Carrera de Agropecuaria",
    "asignatura": "Meteorología y Climatología",
-   "codigo": null,
+   "codigo": "0811BMC3UB-AJ2025",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -2984,10 +2981,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "chakria",
@@ -2998,7 +2992,7 @@
    "universidad": "UPEC",
    "titulacion": "Carrera de Agropecuaria",
    "asignatura": "Agroecología Agrícola",
-   "codigo": null,
+   "codigo": "0811BIT1AA6UP-AJ2025",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -3018,10 +3012,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "clorofilia",
@@ -3032,7 +3023,7 @@
    "universidad": "UPEC",
    "titulacion": "Carrera de Agropecuaria",
    "asignatura": "Fisiología Vegetal",
-   "codigo": null,
+   "codigo": "0811BFV4UB-AJ2025",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -3052,10 +3043,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "cosechia",
@@ -3066,7 +3054,7 @@
    "universidad": "UPEC",
    "titulacion": "Carrera de Agropecuaria",
    "asignatura": "Sistemas de Producción de Cultivos de Ciclo Corto",
-   "codigo": null,
+   "codigo": "ASPUPPP25",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -3100,7 +3088,7 @@
    "universidad": "UPEC",
    "titulacion": "Carrera de Agropecuaria",
    "asignatura": "Sistemas de Producción de Especies Menores y Acuícolas",
-   "codigo": null,
+   "codigo": "0811BSPEMA6UP-AJ2025",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -3120,10 +3108,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "fertilia",
@@ -3134,7 +3119,7 @@
    "universidad": "UPEC",
    "titulacion": "Carrera de Agropecuaria",
    "asignatura": "Nutrición Vegetal",
-   "codigo": null,
+   "codigo": "0811BNV5UP-AJ2025",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -3154,10 +3139,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "fitopatia",
@@ -3202,7 +3184,7 @@
    "universidad": "UPEC",
    "titulacion": "Carrera de Agropecuaria",
    "asignatura": "Fisiología Animal",
-   "codigo": null,
+   "codigo": "0811BFA5UB-AJ2025",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -3222,10 +3204,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "inferencia",
@@ -3236,7 +3215,7 @@
    "universidad": "UPEC",
    "titulacion": "Carrera de Agropecuaria",
    "asignatura": "Estadística Inferencial y Diseño Experimental",
-   "codigo": null,
+   "codigo": "0811BEIDE6UB-AJ2025",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -3256,10 +3235,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "microbia",
@@ -3270,7 +3246,7 @@
    "universidad": "UPEC",
    "titulacion": "Carrera de Agropecuaria",
    "asignatura": "Microbiología",
-   "codigo": null,
+   "codigo": "0811BM2UB-AJ2025",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -3290,10 +3266,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "pastoria",
@@ -3304,7 +3277,7 @@
    "universidad": "UPEC",
    "titulacion": "Carrera de Agropecuaria",
    "asignatura": "Agroecología Pecuaria",
-   "codigo": null,
+   "codigo": "0811BIT1AP6UP-AJ2025",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -3324,10 +3297,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "praderia",
@@ -3338,7 +3308,7 @@
    "universidad": "UPEC",
    "titulacion": "Carrera de Agropecuaria",
    "asignatura": "Sistemas de Producción de Ganadería en Pastoreo",
-   "codigo": null,
+   "codigo": "0811BSPGP7UP-AJ2025",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -3358,10 +3328,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   },
   {
    "id": "racionia",
@@ -3372,7 +3339,7 @@
    "universidad": "UPEC",
    "titulacion": "Carrera de Agropecuaria",
    "asignatura": "Nutrición Animal",
-   "codigo": null,
+   "codigo": "0811BNA6UP-AJ2025",
    "rama": "Agroalimentaria",
    "ambito": "asignatura",
    "autores": [
@@ -3392,10 +3359,7 @@
     "en",
     "pt"
    ],
-   "galeria": "curada",
-   "revisar": [
-    "codigo"
-   ]
+   "galeria": "curada"
   }
  ]
 }
