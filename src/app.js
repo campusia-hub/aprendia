@@ -129,7 +129,7 @@ document.addEventListener('click', e => {
 /* ── pantalla 3: micropíldora ── */
 const conf = {s: 'Seguro', d: 'Dudo', a: 'Lo adivino'};
 function videoHTML(m) {
-  const p = PI[m.p], yt = YT[m.p], a = Math.floor(m.a), b = Math.ceil(m.b);
+  const p = PI[m.p], yt = YT[m.p], a = Math.floor(m.a), b = Math.ceil(m.b) + (p.s === 4 ? 5 : 0);   // sesión 4: sus tiempos no cuentan la portada del vídeo; el margen evita cortar la última frase
   if (yt) return `<div class="nu-video"><iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(yt)}?start=${a}&end=${b}&rel=0&modestbranding=1" title="${esc(tituloDe(m))}" allow="encrypted-media; picture-in-picture; fullscreen" loading="lazy"></iframe></div>`;
   return `<div class="nu-video"><iframe src="https://drive.google.com/file/d/${encodeURIComponent(p.d)}/preview" title="${esc(tituloDe(m))}" allow="autoplay; fullscreen" loading="lazy"></iframe></div><p class="help">${esc(t('Es la píldora completa: ve del {0} al {1}.', mmss(m.a), mmss(m.b)))} <a href="https://drive.google.com/file/d/${encodeURIComponent(p.d)}/view" target="_blank" rel="noopener">${esc(t('Abrir en Drive'))}</a></p>`;
 }

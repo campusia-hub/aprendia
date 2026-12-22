@@ -30,8 +30,8 @@ Para incorporar un banco revisado a la app: modo autor → «Exportar el banco (
 ## Vídeos
 
 Cada micropíldora reproduce un tramo de una píldora grabada (inicio y fin en segundos).
-- **YouTube (recomendado):** subir cada píldora como vídeo **oculto** y poner su identificador en `src/videos.js` (`YT = { 'S1_03': 'abc123XYZ', … }`). Se reproduce con youtube-nocookie y salta al tramo exacto.
-- **Mientras tanto, Google Drive:** si una píldora no tiene identificador de YouTube, se muestra la vista previa de Drive con la indicación «ve del mm:ss al mm:ss». Para que se vea, el fichero de Drive debe estar compartido como «cualquier persona con el enlace».
+- **YouTube:** las 52 píldoras están en la [lista del curso](https://www.youtube.com/playlist?list=PLXfxa77IEWlc) y sus identificadores en `src/videos.js` (`YT = { 'S1_03': 'XKIeOgelN6o', … }`). Se reproducen con youtube-nocookie en el tramo de cada micropíldora.
+- **Reserva, Google Drive:** si una píldora no tiene identificador de YouTube, se muestra la vista previa de Drive con la indicación «ve del mm:ss al mm:ss». Para que se vea, el fichero de Drive debe estar compartido como «cualquier persona con el enlace».
 
 El vídeo solo se carga cuando se pide (ahorra datos).
 
